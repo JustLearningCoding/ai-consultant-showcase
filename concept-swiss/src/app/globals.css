@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: local('Helvetica Neue'), local('HelveticaNeue'), local('Arial');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+:root {
+  /* Swiss Minimalist Palette */
+  --background: 0 0% 98%;
+  --foreground: 0 0% 5%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 5%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 5%;
+  --primary: 0 0% 5%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 0 0% 92%;
+  --secondary-foreground: 0 0% 5%;
+  --muted: 0 0% 92%;
+  --muted-foreground: 0 0% 40%;
+  --accent: 20 100% 50%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 5%;
+  --input: 0 0% 85%;
+  --ring: 20 100% 50%;
+  --radius: 0px;
+
+  /* International Orange */
+  --orange: 20 100% 50%;
+  --orange-hover: 20 100% 45%;
+}
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* Custom Swiss colors */
+  --color-orange: #FF4F00;
+  --color-orange-hover: #E64600;
+  --color-off-white: #FAFAFA;
+  --color-black: #0A0A0A;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-[#FAFAFA] text-foreground antialiased;
+  font-family: 'Helvetica Neue', 'Arial', system-ui, sans-serif;
+}
+
+/* Swiss Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+/* Grid Lines */
+.swiss-grid {
+  background-image: 
+    linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Thick Border Utility */
+.border-thick {
+  border-width: 3px;
+}
+
+.border-extra-thick {
+  border-width: 5px;
+}
+
+/* International Orange Button */
+.btn-orange {
+  background-color: #FF4F00;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.btn-orange:hover {
+  background-color: #E64600;
+}
+
+/* Swiss Divider */
+.swiss-divider {
+  height: 5px;
+  background-color: #0A0A0A;
+}
